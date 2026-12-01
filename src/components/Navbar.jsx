@@ -9,6 +9,7 @@ function Navbar() {                           // the menu at the top of every pa
             <Link to="/">Home</Link>
             <Link to="/about">About</Link>
             <Link to="/portfolio">Portfolio</Link>
+            <Link to="/game">Game</Link>            {/* my API minigame */}
         </nav>
     );
 }

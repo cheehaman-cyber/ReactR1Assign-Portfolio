@@ -7,6 +7,7 @@ import Home from "./Home";              // bring in my Home page (src/Home.jsx)
 import About from "./About";            // bring in my About page (src/About.jsx)
 import Portfolio from "./Portfolio";    // bring in my Portfolio page (src/Portfolio.jsx)
 import Navbar from "./components/Navbar";   // my menu
+import CatFactGame from "./components/CatFactGame";   // my API minigame (src/components/CatFactGame.jsx)
 
 //  PART 2: THE COMPONENT
 // ProjectCard now lives in components/ProjectCard.jsx. App uses it 3 times below.
@@ -21,6 +22,7 @@ function App() {                                          // the whole site
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
         <Route path="/portfolio" element={<Portfolio />} />
+        <Route path="/game" element={<CatFactGame />} />
       </Routes>
     </BrowserRouter>
   );

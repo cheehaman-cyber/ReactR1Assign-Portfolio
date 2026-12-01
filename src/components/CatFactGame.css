@@ -1,0 +1,102 @@
+/* CatFactGame.css: styles for the "Real or Fake? Cat Facts" game.
+   Same rose pink (#c2507a) and cream as the rest of my portfolio. */
+
+.game {
+  max-width: 520px;                         /* not too wide on a laptop */
+  margin: 0 auto;                           /* centred */
+  padding: 20px 16px;
+  text-align: center;
+}
+
+.game-intro {
+  margin-top: -8px;
+}
+
+/* Round + score line */
+.game-score {
+  display: flex;
+  justify-content: space-between;           /* round on the left, score on the right */
+  font-weight: bold;
+  color: #c2507a;
+  margin: 16px 0;
+}
+
+.game-message {
+  margin: 30px 0;
+}
+
+/* The white card holding the 2 facts */
+.game-card {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* One fact = one big button */
+.game-fact {
+  display: block;
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 16px;
+  font-size: 16px;
+  line-height: 1.4;
+  text-align: left;
+  border: 2px solid #c2507a;
+  border-radius: 12px;
+  background: #fdf7f2;
+  cursor: pointer;
+}
+
+.game-fact:hover {
+  background: #f8e1ea;                      /* light pink when the mouse is on it */
+}
+
+.game-fact.right {                          /* the real fact, after guessing */
+  background: #4caf50;
+  border-color: #4caf50;
+  color: white;
+}
+
+.game-fact.wrong {                          /* the fake fact the player clicked */
+  background: #e57373;
+  border-color: #e57373;
+  color: white;
+}
+
+.game-feedback {
+  font-weight: bold;
+  margin-top: 4px;
+}
+
+/* Next / Play again / Try again buttons */
+.game-button {
+  padding: 10px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 20px;                      /* pill shape, like the search bar */
+  background: #c2507a;
+  color: white;
+  cursor: pointer;
+}
+
+.game-button:hover {
+  background: #a63f65;                      /* a bit darker */
+}
+
+/* The list of real facts under the game */
+.game-learned {
+  margin-top: 30px;
+  text-align: left;
+}
+
+.game-learned h2 {
+  color: #c2507a;
+  font-size: 20px;
+  text-align: center;
+}
+
+.game-learned li {
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
