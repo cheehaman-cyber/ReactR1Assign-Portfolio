@@ -5,7 +5,9 @@
 // All the API + game code lives HERE (not in App.jsx), so it is easy to add more later.
 
 import { useState, useEffect } from "react";   // useState = remember a value, useEffect = run code when the page opens
+import { useNavigate } from "react-router-dom";   // useNavigate = go to another page from code (for Log out)
 import "./CatFactGame.css";                      // this component's own styles
+import "./Auth.css";                             // for the Log out button style
 
 // ===== MY FAKE FACTS =====
 // These are all FALSE on purpose. The game mixes one of them with a real fact from the API.
@@ -64,6 +66,15 @@ function CatFactGame() {
     const [learned, setLearned] = useState([]);      // list of real facts seen so far (shown at the bottom)
     const [loading, setLoading] = useState(true);    // true while waiting for the API
     const [error, setError] = useState("");          // a message if the API fails
+    const navigate = useNavigate();
+
+    // ===== LOG OUT (Lesson R6) =====
+    // Remove the "logged in" note from localStorage, then go back to the login page.
+    // The username + password stay saved, so the user can log in again.
+    function logout() {
+        localStorage.removeItem("isLoggedIn");
+        navigate("/login");
+    }
 
     // ===== GET A ROUND, THEN SAVE IT IN MEMORY =====
     // .then  = when the API has answered: save the facts
@@ -121,6 +132,11 @@ function CatFactGame() {
     // ===== WHAT SHOWS ON THE PAGE =====
     return (
         <section className="game">
+            {/* who is playing + Log out button */}
+            <p>
+                Hi, {localStorage.getItem("username")}!{" "}
+                <button className="logout-button" onClick={logout}>Log out</button>
+            </p>
             <h1>Real or Fake? 🐱</h1>
             <p className="game-intro">One cat fact is real, one is made up. Can you spot the real one?</p>
 

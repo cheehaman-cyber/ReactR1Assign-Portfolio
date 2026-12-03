@@ -1,0 +1,101 @@
+/* Auth.css: styles for the Register and Login pages.
+   Same rose pink (#c2507a) and cream as the rest of my portfolio and the game. */
+
+.auth {
+  max-width: 400px;                         /* a small, narrow form */
+  margin: 0 auto;                           /* centred */
+  padding: 20px 16px;
+  text-align: center;
+}
+
+.auth-intro {
+  margin-top: -8px;
+}
+
+/* The white card holding the form */
+.auth-card {
+  display: flex;
+  flex-direction: column;                   /* label, box, label, box... one under the other */
+  text-align: left;
+  background: white;
+  border-radius: 16px;
+  padding: 24px 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.auth-card label {
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.auth-card input {
+  padding: 10px 16px;
+  margin-bottom: 16px;
+  font-size: 16px;
+  border: 2px solid #c2507a;                /* same as the search bar */
+  border-radius: 20px;
+  box-sizing: border-box;
+}
+
+.auth-card input:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(194, 80, 122, 0.25);  /* soft pink glow */
+}
+
+/* Password rules list: grey ✘ until passed, then green ✔ */
+.auth-rules {
+  list-style: none;                         /* no dots, the ✔ / ✘ are the dots */
+  padding: 0;
+  margin: -8px 0 16px;
+  font-size: 14px;
+  color: #999;
+}
+
+.auth-rules li.passed {
+  color: #4caf50;                           /* green, like the right answer in the game */
+}
+
+.auth-error {
+  color: #d32f2f;
+  font-weight: bold;
+  margin: 0 0 12px;
+}
+
+.auth-button {
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 20px;                      /* pill shape */
+  background: #c2507a;
+  color: white;
+  cursor: pointer;
+}
+
+.auth-button:hover {
+  background: #a63f65;                      /* a bit darker */
+}
+
+.auth-switch {
+  text-align: center;
+  margin-bottom: 0;
+}
+
+.auth-switch a {
+  color: #c2507a;
+  font-weight: bold;
+}
+
+/* Log out button on the game page */
+.logout-button {
+  background: none;
+  border: 2px solid #c2507a;
+  color: #c2507a;
+  border-radius: 20px;
+  padding: 6px 16px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.logout-button:hover {
+  background: #f8e1ea;
+}
